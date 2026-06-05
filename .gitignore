@@ -1,0 +1,37 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Environments and local secrets
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Large or generated research artifacts
+data/raw/
+data/processed/
+results/models/
+results/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# Logs and temporary outputs
+*.log
+logs/
+tmp/
+temp/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
