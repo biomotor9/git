@@ -1,0 +1,11 @@
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+
+def load_config(path: str | Path) -> dict[str, Any]:
+    """加载 YAML 配置文件。"""
+    with Path(path).open("r", encoding="utf-8") as file:
+        data = yaml.safe_load(file)
+    return data or {}
